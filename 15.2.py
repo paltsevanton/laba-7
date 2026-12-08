@@ -19,7 +19,7 @@ for i in range(1, n):
     if is_prime(i):
         if is_prime(n - i):
             print('Гипотеза Гольдбаха выполняется')
-            print(i, n-i)
+            print('Число представляется в виде суммы двух простых чисел',i, 'и',n-i)
             break
 else:
     print('Гипотеза Гольдбаха не выполняется')
